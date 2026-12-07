@@ -1,7 +1,7 @@
 {
   "keyword": "flora ai api",
   "title": "Flora AI API: Techniques, MCP and workflow alternatives",
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-07",
   "capabilityChecks": [
     {
       "key": "restApi",
@@ -152,11 +152,11 @@
         "firstPartyMcp": null
       },
       "live": {
-        "stars": 149362,
-        "lastPush": "2026-11-30T19:09:50Z",
-        "latestRelease": "v0.46.0",
-        "latestReleaseDate": "2026-11-18",
-        "checkedAt": "2026-11-30"
+        "stars": 150365,
+        "lastPush": "2026-12-07T18:59:42Z",
+        "latestRelease": "v0.47.0",
+        "latestReleaseDate": "2026-12-02",
+        "checkedAt": "2026-12-07"
       }
     },
     {
